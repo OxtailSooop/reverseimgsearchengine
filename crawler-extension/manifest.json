@@ -1,0 +1,19 @@
+{
+	"name": "Crawler Extension",
+	"description": "Crawler Extension",
+	"version": "1.0",
+	"manifest_version": 3,
+	"action": {
+		"default_popup": "index.html"
+	},
+	"permissions": [
+    	"webRequest"
+	],
+	"background": {
+		"service_worker": "sw.js"
+	},
+	"host_permissions": [
+		"https://*/*",
+		"https://*/"
+	]
+}
